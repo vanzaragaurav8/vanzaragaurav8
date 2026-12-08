@@ -8,7 +8,6 @@ I build with **Python, JavaScript, React, FastAPI** and I'm learning **AI/ML** b
 
 - **Sign-Language Detector** — Python + ML, detects sign-language gestures from video
 - **AI CCTV / Exam Proctoring System** — Python + AI/ML, monitors exam sessions via camera
-- **Gym Business Website** — full website for a gym in Ahmedabad
 - **Freelance demos** — website + AI-chat demos for 11 USA restaurants and gyms in Texas and Dubai
 
 ## Currently
